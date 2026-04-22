@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "16VHyTlNv+4UFNw/9nB82SRnyLk3BWgG+a0ojaTCeRI=",
+  "Source": "FileSanitizerService.Api",
+  "BasePath": "_content/FileSanitizerService.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
